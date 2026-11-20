@@ -1,6 +1,6 @@
 # TRACE
 
-Jongwon Kim(KENTECH), Seyong Ahn(SUNY), Hoseong Ahn(SKKU), Ryan Donghan Kwon(SKKU)
+* Jongwon Kim(KENTECH), Seyong Ahn(SUNY), Hoseong Ahn(SKKU), Ryan Donghan Kwon(SKKU)
 
 Task-regret-aware instance association for embodied instruction following.
 The package decides whether a host agent should commit to one interaction mask
